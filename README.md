@@ -1,7 +1,7 @@
 # OBE 成果导向教育达成度分析系统
 
 <p align="center">
-  <img src="docs/images/logo.png" alt="OBE分析系统标志" width="200"/>
+  <img src="docs/images/logo.svg" alt="OBE分析系统标志" width="200"/>
 </p>
 
 <p align="center">
