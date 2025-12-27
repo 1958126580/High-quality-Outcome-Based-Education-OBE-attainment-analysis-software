@@ -1,11 +1,11 @@
-# OBE Attainment Analysis System
+# OBE 成果导向教育达成度分析系统
 
 <p align="center">
-  <img src="docs/images/logo.png" alt="OBE Analysis System Logo" width="200"/>
+  <img src="docs/images/logo.png" alt="OBE分析系统标志" width="200"/>
 </p>
 
 <p align="center">
-  <strong>Enterprise-Grade Outcome-Based Education Analysis Platform</strong>
+  <strong>企业级成果导向教育分析平台</strong>
 </p>
 
 <p align="center">
@@ -13,339 +13,339 @@
   <a href="https://fastapi.tiangolo.com"><img src="https://img.shields.io/badge/FastAPI-0.104+-green.svg" alt="FastAPI"></a>
   <a href="https://reactjs.org"><img src="https://img.shields.io/badge/React-18+-61DAFB.svg" alt="React"></a>
   <a href="https://typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-5.0+-3178C6.svg" alt="TypeScript"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Coverage-85%25-brightgreen.svg" alt="Coverage"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/许可证-MIT-yellow.svg" alt="许可证"></a>
+  <a href="#"><img src="https://img.shields.io/badge/覆盖率-85%25-brightgreen.svg" alt="覆盖率"></a>
 </p>
 
 <p align="center">
-  <a href="#key-features">Features</a> |
-  <a href="#quick-start">Quick Start</a> |
-  <a href="#documentation">Documentation</a> |
-  <a href="#api-reference">API Reference</a> |
-  <a href="#contributing">Contributing</a>
+  <a href="#核心功能">功能特性</a> |
+  <a href="#快速开始">快速开始</a> |
+  <a href="#文档说明">文档说明</a> |
+  <a href="#api参考">API参考</a> |
+  <a href="#贡献指南">贡献指南</a>
 </p>
 
 ---
 
-## Overview
+## 概述
 
-The **OBE Attainment Analysis System** is a comprehensive, enterprise-grade software platform designed for higher education institutions to implement, track, and analyze Outcome-Based Education (OBE) frameworks. This system provides in-depth analysis of student learning outcomes, integrates with Large Language Models for intelligent insights, and delivers actionable recommendations for continuous curriculum improvement.
+**OBE成果导向教育达成度分析系统**是一款全面的企业级软件平台，专为高等教育机构设计，用于实施、跟踪和分析成果导向教育（OBE）框架。该系统提供深度学生学习成果分析，集成大语言模型实现智能洞察，并提供可操作的持续课程改进建议。
 
-### Why OBE Analysis System?
+### 为什么选择OBE分析系统？
 
-- **Accreditation Compliance**: Designed to meet ABET, Washington Accord, and other international accreditation standards
-- **Data-Driven Decisions**: Transform raw assessment data into actionable insights
-- **AI-Powered Analysis**: Leverage LLM integration for intelligent recommendations
-- **Scalable Architecture**: Handle thousands of students, courses, and assessments
-- **Modern Technology Stack**: Built with cutting-edge technologies for performance and maintainability
-
----
-
-## Educational Framework Support
-
-This system implements comprehensive OBE assessment methodologies based on authoritative educational theories:
-
-| Framework | Description | Implementation |
-|-----------|-------------|----------------|
-| **Bloom's Taxonomy** | Cognitive domain classification for learning objectives | CLO classification by cognitive level (Remember → Create) |
-| **Constructive Alignment** | Alignment of learning outcomes, teaching activities, and assessments | Curriculum mapping and alignment verification |
-| **Kirkpatrick's Model** | Four-level training evaluation framework | Multi-level outcome assessment and feedback |
-| **ABET Criteria** | Engineering accreditation standards | Graduate attribute mapping and documentation |
-| **Washington Accord** | International engineering education agreement | 12 Graduate Attributes (GA) support |
+- **认证合规性**：满足ABET、华盛顿协议及其他国际认证标准的设计
+- **数据驱动决策**：将原始评估数据转化为可执行的洞察
+- **AI智能分析**：利用大语言模型集成提供智能建议
+- **可扩展架构**：支持处理数千名学生、课程和评估
+- **现代技术栈**：采用前沿技术构建，确保性能和可维护性
 
 ---
 
-## Key Features
+## 教育理论框架支持
 
-### Data Integration & Management
+本系统基于权威教育理论实现全面的OBE评估方法：
 
-- **Talent Cultivation Programs**: Complete curriculum structure management
-- **Course Syllabi**: Detailed course content and learning objectives
-- **Examination Outlines**: Assessment design and rubric management
-- **Daily Performance Tracking**: Attendance, participation, and formative assessments
-- **Comprehensive Assessment**: Quizzes, assignments, projects, labs, and examinations
-- **Enterprise Feedback**: Industry evaluations and internship performance
+| 框架 | 描述 | 实现方式 |
+|------|------|----------|
+| **布鲁姆分类法** | 学习目标的认知领域分类 | 按认知层次分类课程学习成果（记忆→创造） |
+| **建构性对齐** | 学习成果、教学活动与评估的一致性 | 课程映射与对齐验证 |
+| **柯克帕特里克模型** | 四级培训评估框架 | 多层次成果评估与反馈 |
+| **ABET标准** | 工程教育认证标准 | 毕业要求属性映射与文档 |
+| **华盛顿协议** | 国际工程教育协议 | 支持12项毕业生属性（GA） |
 
-### OBE Calculation Engine
+---
+
+## 核心功能
+
+### 数据集成与管理
+
+- **人才培养方案**：完整的课程体系结构管理
+- **课程大纲**：详细的课程内容和学习目标
+- **考试大纲**：评估设计与评分标准管理
+- **日常表现跟踪**：考勤、参与度和形成性评估
+- **综合评估**：测验、作业、项目、实验和考试
+- **企业反馈**：行业评价和实习表现
+
+### OBE计算引擎
 
 ```
-CLO Attainment = Σ(Assessment Score × Weight) / Σ(Maximum Score × Weight)
+课程学习成果达成度 = Σ(评估分数 × 权重) / Σ(满分 × 权重)
 
-PLO Attainment = Σ(CLO Attainment × CLO-PLO Weight) / Σ(CLO-PLO Weights)
+毕业要求达成度 = Σ(CLO达成度 × CLO-PLO权重) / Σ(CLO-PLO权重)
 
-GA Attainment = Σ(PLO Attainment × PLO-GA Weight) / Σ(PLO-GA Weights)
+毕业生属性达成度 = Σ(PLO达成度 × PLO-GA权重) / Σ(PLO-GA权重)
 ```
 
-**Supported Calculation Methods:**
+**支持的计算方法：**
 
-| Method | Description | Best For |
-|--------|-------------|----------|
-| `direct` | Simple average of normalized scores | Formative assessment |
-| `threshold` | Percentage of students meeting threshold | OBE compliance reporting |
-| `weighted_direct` | Weighted average by assessment importance | Summative assessment |
-| `weighted_threshold` | Weighted threshold with importance factors | Comprehensive analysis |
+| 方法 | 描述 | 适用场景 |
+|------|------|----------|
+| `direct`（直接法） | 归一化分数的简单平均 | 形成性评估 |
+| `threshold`（阈值法） | 达到阈值的学生百分比 | OBE合规报告 |
+| `weighted_direct`（加权直接法） | 按评估重要性加权平均 | 终结性评估 |
+| `weighted_threshold`（加权阈值法） | 带重要性因子的加权阈值 | 综合分析 |
 
-### AI-Powered Analysis
+### AI智能分析
 
-- **Qualitative Feedback Analysis**: Natural language processing of student feedback
-- **Pattern Recognition**: Automated identification of performance trends
-- **Personalized Recommendations**: Individual learning pathway suggestions
-- **Teaching Reform Insights**: Data-driven curriculum improvement suggestions
-- **Predictive Analytics**: At-risk student identification and intervention recommendations
+- **定性反馈分析**：学生反馈的自然语言处理
+- **模式识别**：自动识别表现趋势
+- **个性化建议**：个人学习路径建议
+- **教学改革洞察**：数据驱动的课程改进建议
+- **预测分析**：学业预警学生识别和干预建议
 
-### Visualization & Reporting
+### 可视化与报告
 
-- **Interactive Dashboards**: Real-time KPI visualization
-- **Attainment Charts**: Radar plots, bar charts, and trend analysis
-- **Cohort Comparison**: Cross-cohort performance benchmarking
-- **Export Formats**: PDF, Excel, CSV, and JSON reports
-- **Accreditation Reports**: Pre-formatted documentation for accreditation visits
+- **交互式仪表板**：实时KPI可视化
+- **达成度图表**：雷达图、柱状图和趋势分析
+- **队列比较**：跨届学生表现基准对比
+- **导出格式**：PDF、Excel、CSV和JSON报告
+- **认证报告**：预格式化的认证访问文档
 
-### Continuous Improvement
+### 持续改进
 
-- **Gap Analysis**: Automatic identification of outcome gaps
-- **Action Plan Management**: Track improvement initiatives
-- **Historical Trends**: Multi-year performance tracking
-- **Benchmarking**: Compare against institutional and national standards
+- **差距分析**：自动识别成果差距
+- **行动计划管理**：跟踪改进举措
+- **历史趋势**：多年表现跟踪
+- **标杆管理**：与院校和国家标准对比
 
 ---
 
-## System Architecture
+## 系统架构
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
-│                     FRONTEND (React + TypeScript + Vite)                 │
+│                    前端 (React + TypeScript + Vite)                       │
 │  ┌────────────┐  ┌────────────┐  ┌────────────┐  ┌────────────────┐    │
-│  │ Dashboard  │  │ Data Entry │  │  Reports   │  │ Analysis View  │    │
-│  │   Page     │  │   Forms    │  │  Builder   │  │   Interface    │    │
+│  │   仪表板    │  │  数据录入   │  │   报告     │  │   分析视图     │    │
+│  │   页面     │  │   表单     │  │   构建器    │  │    界面       │    │
 │  └────────────┘  └────────────┘  └────────────┘  └────────────────┘    │
 │                                                                          │
-│  State: Zustand + React Query | Styling: Tailwind CSS | Charts: Recharts│
+│   状态管理: Zustand + React Query | 样式: Tailwind CSS | 图表: Recharts │
 └──────────────────────────────────┬──────────────────────────────────────┘
                                    │ REST API (HTTPS)
                                    ▼
 ┌─────────────────────────────────────────────────────────────────────────┐
-│                      BACKEND (FastAPI + Python 3.11+)                    │
+│                      后端 (FastAPI + Python 3.11+)                       │
 │                                                                          │
 │  ┌────────────────────────────────────────────────────────────────┐    │
-│  │                        API Layer (v1)                           │    │
+│  │                       API 层 (v1)                               │    │
 │  │  /auth  /users  /academic  /outcomes  /assessments  /analysis  │    │
 │  └────────────────────────────────────────────────────────────────┘    │
 │                                   │                                      │
 │  ┌────────────────┐  ┌────────────────┐  ┌────────────────────────┐    │
-│  │   OBE Engine   │  │  LLM Service   │  │    Task Queue          │    │
-│  │  - Calculator  │  │  - OpenAI      │  │    (Celery)            │    │
-│  │  - Aggregator  │  │  - Anthropic   │  │  - Background Jobs     │    │
-│  │  - Statistics  │  │  - Prompts     │  │  - Scheduled Tasks     │    │
+│  │   OBE引擎      │  │   LLM服务      │  │     任务队列           │    │
+│  │  - 计算器      │  │  - OpenAI      │  │    (Celery)           │    │
+│  │  - 聚合器      │  │  - Anthropic   │  │  - 后台任务            │    │
+│  │  - 统计器      │  │  - 提示词      │  │  - 定时任务            │    │
 │  └────────────────┘  └────────────────┘  └────────────────────────┘    │
 │                                                                          │
-│  Security: JWT + RBAC | Validation: Pydantic | ORM: SQLAlchemy 2.0     │
+│         安全: JWT + RBAC | 验证: Pydantic | ORM: SQLAlchemy 2.0         │
 └──────────────────────────────────┬──────────────────────────────────────┘
                                    │
 ┌──────────────────────────────────┴──────────────────────────────────────┐
-│                           DATA LAYER                                     │
+│                              数据层                                       │
 │                                                                          │
 │  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────────┐     │
 │  │   PostgreSQL    │  │      Redis      │  │       MinIO         │     │
-│  │  (Primary DB)   │  │  (Cache/Queue)  │  │   (File Storage)    │     │
+│  │   (主数据库)    │  │  (缓存/队列)    │  │    (文件存储)        │     │
 │  │                 │  │                 │  │                     │     │
-│  │  - Users        │  │  - Sessions     │  │  - Reports          │     │
-│  │  - Academic     │  │  - Cache        │  │  - Exports          │     │
-│  │  - Outcomes     │  │  - Task Queue   │  │  - Uploads          │     │
-│  │  - Assessments  │  │                 │  │                     │     │
-│  │  - Analysis     │  │                 │  │                     │     │
+│  │  - 用户         │  │  - 会话         │  │  - 报告             │     │
+│  │  - 学术         │  │  - 缓存         │  │  - 导出             │     │
+│  │  - 成果         │  │  - 任务队列     │  │  - 上传             │     │
+│  │  - 评估         │  │                 │  │                     │     │
+│  │  - 分析         │  │                 │  │                     │     │
 │  └─────────────────┘  └─────────────────┘  └─────────────────────┘     │
 └─────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## Quick Start
+## 快速开始
 
-### Prerequisites
+### 环境要求
 
-| Requirement | Minimum Version | Recommended |
-|-------------|-----------------|-------------|
+| 要求 | 最低版本 | 推荐版本 |
+|------|----------|----------|
 | Python | 3.11+ | 3.12 |
 | Node.js | 18+ | 20 LTS |
 | PostgreSQL | 15+ | 16 |
 | Redis | 7+ | 7.2 |
-| Docker | 24+ | Latest |
+| Docker | 24+ | 最新版 |
 
-### Option 1: Docker Compose (Recommended)
+### 方式一：Docker Compose（推荐）
 
 ```bash
-# Clone the repository
+# 克隆仓库
 git clone https://github.com/your-org/obe-attainment-analysis.git
 cd obe-attainment-analysis
 
-# Copy environment configuration
+# 复制环境配置
 cp .env.example .env
 
-# Edit configuration (set database passwords, API keys, etc.)
+# 编辑配置（设置数据库密码、API密钥等）
 nano .env
 
-# Start all services
+# 启动所有服务
 docker-compose up -d
 
-# Check service status
+# 检查服务状态
 docker-compose ps
 
-# View logs
+# 查看日志
 docker-compose logs -f backend
 ```
 
-Access the application:
-- **Frontend**: http://localhost:3000
-- **API Documentation**: http://localhost:8000/docs
-- **Database Admin**: http://localhost:8080
+访问应用：
+- **前端界面**：http://localhost:3000
+- **API文档**：http://localhost:8000/docs
+- **数据库管理**：http://localhost:8080
 
-### Option 2: Manual Installation
+### 方式二：手动安装
 
-#### Backend Setup
+#### 后端设置
 
 ```bash
 cd backend
 
-# Create virtual environment
+# 创建虚拟环境
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
 
-# Install dependencies
+# 安装依赖
 pip install -r requirements.txt
 
-# Configure environment
+# 配置环境
 cp .env.example .env
-# Edit .env with your database credentials and settings
+# 编辑 .env 填写数据库凭据和设置
 
-# Run database migrations
+# 运行数据库迁移
 alembic upgrade head
 
-# Seed sample data (optional)
+# 填充示例数据（可选）
 python -m app.scripts.seed_data
 
-# Start development server
+# 启动开发服务器
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-#### Frontend Setup
+#### 前端设置
 
 ```bash
 cd frontend
 
-# Install dependencies
+# 安装依赖
 npm install
 
-# Configure environment
+# 配置环境
 cp .env.example .env
-# Edit .env with API URL
+# 编辑 .env 填写API地址
 
-# Start development server
+# 启动开发服务器
 npm run dev
 ```
 
-### Default Credentials
+### 默认账户
 
-| Role | Email | Password |
-|------|-------|----------|
-| Administrator | admin@university.edu | admin123 |
-| Coordinator | coord@university.edu | coord123 |
-| Instructor | instructor@university.edu | inst123 |
+| 角色 | 邮箱 | 密码 |
+|------|------|------|
+| 管理员 | admin@university.edu | admin123 |
+| 协调员 | coord@university.edu | coord123 |
+| 教师 | instructor@university.edu | inst123 |
 
-> **Security Note**: Change default passwords immediately in production!
+> **安全提示**：生产环境请立即修改默认密码！
 
 ---
 
-## Project Structure
+## 项目结构
 
 ```
 obe-attainment-analysis/
-├── backend/                      # FastAPI Backend Application
+├── backend/                      # FastAPI 后端应用
 │   ├── app/
-│   │   ├── api/                 # REST API Endpoints
-│   │   │   └── v1/              # API Version 1
-│   │   │       ├── auth.py      # Authentication endpoints
-│   │   │       ├── users.py     # User management
-│   │   │       ├── academic.py  # Programs, courses, semesters
-│   │   │       ├── outcomes.py  # CLO, PLO, GA management
-│   │   │       ├── assessments.py # Assessment & scoring
-│   │   │       ├── students.py  # Student data
-│   │   │       └── analysis.py  # OBE analysis endpoints
-│   │   ├── core/                # Core Configuration
-│   │   │   ├── config.py        # Application settings
-│   │   │   ├── database.py      # Database connection
-│   │   │   └── security.py      # Authentication & authorization
-│   │   ├── models/              # SQLAlchemy ORM Models
-│   │   │   ├── user.py          # User & roles
-│   │   │   ├── academic.py      # Academic structure
-│   │   │   ├── outcome.py       # Learning outcomes
-│   │   │   ├── assessment.py    # Assessments & scores
-│   │   │   └── analysis.py      # Analysis results
-│   │   ├── obe_engine/          # OBE Calculation Engine
-│   │   │   ├── calculator.py    # Core calculations
-│   │   │   ├── aggregator.py    # Multi-level aggregation
-│   │   │   └── statistics.py    # Statistical analysis
-│   │   └── llm/                 # LLM Integration
-│   │       ├── service.py       # LLM service wrapper
-│   │       ├── analyzer.py      # AI analysis functions
-│   │       └── prompts.py       # Prompt templates
-│   ├── tests/                   # Test Suite
-│   │   ├── unit/                # Unit tests
-│   │   └── api/                 # API integration tests
-│   ├── alembic/                 # Database Migrations
-│   ├── requirements.txt         # Python dependencies
-│   └── Dockerfile              # Backend container
+│   │   ├── api/                 # REST API 接口
+│   │   │   └── v1/              # API 版本1
+│   │   │       ├── auth.py      # 认证接口
+│   │   │       ├── users.py     # 用户管理
+│   │   │       ├── academic.py  # 专业、课程、学期
+│   │   │       ├── outcomes.py  # CLO、PLO、GA管理
+│   │   │       ├── assessments.py # 评估与成绩
+│   │   │       ├── students.py  # 学生数据
+│   │   │       └── analysis.py  # OBE分析接口
+│   │   ├── core/                # 核心配置
+│   │   │   ├── config.py        # 应用设置
+│   │   │   ├── database.py      # 数据库连接
+│   │   │   └── security.py      # 认证与授权
+│   │   ├── models/              # SQLAlchemy ORM 模型
+│   │   │   ├── user.py          # 用户与角色
+│   │   │   ├── academic.py      # 学术结构
+│   │   │   ├── outcome.py       # 学习成果
+│   │   │   ├── assessment.py    # 评估与成绩
+│   │   │   └── analysis.py      # 分析结果
+│   │   ├── obe_engine/          # OBE 计算引擎
+│   │   │   ├── calculator.py    # 核心计算
+│   │   │   ├── aggregator.py    # 多级聚合
+│   │   │   └── statistics.py    # 统计分析
+│   │   └── llm/                 # LLM 集成
+│   │       ├── service.py       # LLM 服务封装
+│   │       ├── analyzer.py      # AI 分析功能
+│   │       └── prompts.py       # 提示词模板
+│   ├── tests/                   # 测试套件
+│   │   ├── unit/                # 单元测试
+│   │   └── api/                 # API 集成测试
+│   ├── alembic/                 # 数据库迁移
+│   ├── requirements.txt         # Python 依赖
+│   └── Dockerfile              # 后端容器
 │
-├── frontend/                    # React Frontend Application
+├── frontend/                    # React 前端应用
 │   ├── src/
-│   │   ├── components/         # Reusable components
-│   │   ├── pages/              # Page components
-│   │   ├── services/           # API services
-│   │   ├── store/              # State management
-│   │   └── types/              # TypeScript types
-│   ├── package.json            # Node dependencies
-│   └── Dockerfile             # Frontend container
+│   │   ├── components/         # 可复用组件
+│   │   ├── pages/              # 页面组件
+│   │   ├── services/           # API 服务
+│   │   ├── store/              # 状态管理
+│   │   └── types/              # TypeScript 类型
+│   ├── package.json            # Node 依赖
+│   └── Dockerfile             # 前端容器
 │
-├── docs/                       # Documentation
-│   ├── api/                   # API documentation
-│   ├── user-manual/           # User guides
-│   ├── deployment/            # Deployment guides
-│   └── obe-theory/            # OBE methodology docs
+├── docs/                       # 文档
+│   ├── api/                   # API 文档
+│   ├── user-manual/           # 用户手册
+│   ├── deployment/            # 部署指南
+│   └── obe-theory/            # OBE 理论文档
 │
-├── docker-compose.yml          # Container orchestration
-└── README.md                   # This file
+├── docker-compose.yml          # 容器编排
+└── README.md                   # 本文件
 ```
 
 ---
 
-## Documentation
+## 文档说明
 
-| Document | Description |
-|----------|-------------|
-| [API Reference](docs/api/README.md) | Complete REST API documentation |
-| [User Manual](docs/user-manual/README.md) | End-user guide with screenshots |
-| [Deployment Guide](docs/deployment/README.md) | Production deployment instructions |
-| [OBE Theory](docs/obe-theory/README.md) | Educational framework background |
-| [Developer Guide](docs/developer-guide/README.md) | Development setup and contribution guidelines |
-| [Security Guide](docs/security/README.md) | Security best practices and configuration |
+| 文档 | 描述 |
+|------|------|
+| [API参考](docs/api/README.md) | 完整的REST API文档 |
+| [用户手册](docs/user-manual/README.md) | 终端用户指南（含截图） |
+| [部署指南](docs/deployment/README.md) | 生产环境部署说明 |
+| [OBE理论](docs/obe-theory/README.md) | 教育框架背景 |
+| [开发指南](docs/developer-guide/README.md) | 开发设置与贡献指南 |
+| [安全指南](docs/security/README.md) | 安全最佳实践与配置 |
 
 ---
 
-## API Reference
+## API参考
 
-### Authentication
+### 认证
 
 ```bash
-# Login and get access token
+# 登录获取访问令牌
 curl -X POST http://localhost:8000/api/v1/auth/login \
   -H "Content-Type: application/json" \
   -d '{"email": "admin@university.edu", "password": "admin123"}'
 ```
 
-### CLO Analysis Example
+### CLO分析示例
 
 ```bash
-# Calculate CLO attainment for a course offering
+# 计算课程开设的CLO达成度
 curl -X POST http://localhost:8000/api/v1/analysis/clo \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
@@ -356,13 +356,13 @@ curl -X POST http://localhost:8000/api/v1/analysis/clo \
   }'
 ```
 
-### Response Example
+### 响应示例
 
 ```json
 {
   "id": 1,
   "analysis_type": "CLO_ATTAINMENT",
-  "summary": "CLO attainment analysis completed for 4 outcomes. Overall attainment: 72.5% (Good). 3/4 outcomes meeting target.",
+  "summary": "CLO达成度分析完成，共4个成果。总体达成度：72.5%（良好）。3/4个成果达标。",
   "overall_attainment": 0.725,
   "attainment_level": "good",
   "student_count": 50,
@@ -370,7 +370,7 @@ curl -X POST http://localhost:8000/api/v1/analysis/clo \
     {
       "outcome_id": 1,
       "outcome_code": "CLO1",
-      "outcome_name": "Apply programming fundamentals",
+      "outcome_name": "应用编程基础",
       "attainment_value": 0.78,
       "target_value": 0.6,
       "level": "good",
@@ -383,73 +383,73 @@ curl -X POST http://localhost:8000/api/v1/analysis/clo \
       "priority": 1,
       "outcome_code": "CLO4",
       "gap": "8.5%",
-      "recommendation": "Review assessment strategies"
+      "recommendation": "审查评估策略"
     }
   ]
 }
 ```
 
-For complete API documentation, see [API Reference](docs/api/README.md).
+完整API文档请参阅 [API参考](docs/api/README.md)。
 
 ---
 
-## Testing
+## 测试
 
-### Backend Tests
+### 后端测试
 
 ```bash
 cd backend
 
-# Run all tests
+# 运行所有测试
 pytest
 
-# Run with coverage report
+# 生成覆盖率报告
 pytest --cov=app --cov-report=html
 
-# Run specific test category
+# 运行特定测试类别
 pytest tests/unit/
 pytest tests/api/
 ```
 
-### Frontend Tests
+### 前端测试
 
 ```bash
 cd frontend
 
-# Run all tests
+# 运行所有测试
 npm run test
 
-# Run with coverage
+# 生成覆盖率报告
 npm run test:coverage
 
-# Run in watch mode
+# 监视模式运行
 npm run test:watch
 ```
 
 ---
 
-## Configuration
+## 配置说明
 
-### Environment Variables
+### 环境变量
 
-Key configuration options (see `.env.example` for complete list):
+主要配置选项（完整列表参见 `.env.example`）：
 
 ```bash
-# Database
+# 数据库
 DATABASE_URL=postgresql+asyncpg://user:password@localhost:5432/obe_db
 
-# Security
+# 安全
 SECRET_KEY=your-secret-key-here
 ACCESS_TOKEN_EXPIRE_MINUTES=30
 
 # Redis
 REDIS_URL=redis://localhost:6379/0
 
-# LLM Configuration (optional)
+# LLM配置（可选）
 OPENAI_API_KEY=sk-...
 ANTHROPIC_API_KEY=sk-ant-...
 
-# OBE Settings
+# OBE设置
 OBE_DEFAULT_THRESHOLD=60.0
 OBE_EXCELLENT_THRESHOLD=80.0
 OBE_GOOD_THRESHOLD=70.0
@@ -458,106 +458,106 @@ OBE_SATISFACTORY_THRESHOLD=60.0
 
 ---
 
-## Security
+## 安全说明
 
-### Authentication & Authorization
+### 认证与授权
 
-- **JWT-based Authentication**: Secure token-based authentication
-- **Role-Based Access Control (RBAC)**: Five user roles with granular permissions
-- **Password Security**: Bcrypt hashing with salt
+- **基于JWT的认证**：安全的令牌认证
+- **基于角色的访问控制（RBAC）**：五种用户角色，细粒度权限
+- **密码安全**：使用盐的Bcrypt哈希
 
-### User Roles
+### 用户角色
 
-| Role | Permissions |
+| 角色 | 权限 |
+|------|------|
+| **管理员** | 完全系统访问，用户管理 |
+| **协调员** | 专业级管理，报告 |
+| **教师** | 课程管理，成绩录入 |
+| **学生** | 仅查看自己的结果 |
+| **访客** | 只读访问报告 |
+
+### 安全最佳实践
+
+1. 生产环境始终使用HTTPS
+2. 立即修改默认密码
+3. 设置强SECRET_KEY值
+4. 启用速率限制
+5. 定期安全审计
+
+详细安全配置请参阅 [安全指南](docs/security/README.md)。
+
+---
+
+## 性能说明
+
+### 优化特性
+
+- **异步/等待**：后端全程非阻塞I/O
+- **连接池**：高效的数据库连接管理
+- **Redis缓存**：频繁访问数据的响应缓存
+- **懒加载**：按需加载前端组件
+- **数据库索引**：常见访问模式的优化查询
+
+### 性能基准
+
+| 操作 | 平均响应时间 |
 |------|-------------|
-| **Admin** | Full system access, user management |
-| **Coordinator** | Program-level management, reports |
-| **Instructor** | Course management, score entry |
-| **Student** | View own results only |
-| **Viewer** | Read-only access to reports |
-
-### Security Best Practices
-
-1. Always use HTTPS in production
-2. Change default passwords immediately
-3. Set strong SECRET_KEY values
-4. Enable rate limiting
-5. Regular security audits
-
-For detailed security configuration, see [Security Guide](docs/security/README.md).
+| CLO分析（50名学生） | < 200ms |
+| PLO聚合（10门课程） | < 500ms |
+| 仪表板加载 | < 1s |
+| 报告生成 | < 3s |
 
 ---
 
-## Performance
+## 贡献指南
 
-### Optimization Features
+我们欢迎贡献！请参阅 [贡献指南](CONTRIBUTING.md) 了解详情。
 
-- **Async/Await**: Non-blocking I/O throughout the backend
-- **Connection Pooling**: Efficient database connection management
-- **Redis Caching**: Response caching for frequently accessed data
-- **Lazy Loading**: Frontend components loaded on demand
-- **Database Indexing**: Optimized queries for common access patterns
+### 开发流程
 
-### Benchmarks
+1. Fork 仓库
+2. 创建功能分支（`git checkout -b feature/amazing-feature`）
+3. 进行更改
+4. 运行测试（`pytest && npm test`）
+5. 提交更改（`git commit -m 'Add amazing feature'`）
+6. 推送到分支（`git push origin feature/amazing-feature`）
+7. 创建 Pull Request
 
-| Operation | Average Response Time |
-|-----------|----------------------|
-| CLO Analysis (50 students) | < 200ms |
-| PLO Aggregation (10 courses) | < 500ms |
-| Dashboard Load | < 1s |
-| Report Generation | < 3s |
+### 代码规范
 
----
-
-## Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
-
-### Development Workflow
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Make your changes
-4. Run tests (`pytest && npm test`)
-5. Commit your changes (`git commit -m 'Add amazing feature'`)
-6. Push to the branch (`git push origin feature/amazing-feature`)
-7. Open a Pull Request
-
-### Code Style
-
-- **Python**: Follow PEP 8, use Black formatter, type hints required
-- **TypeScript**: ESLint configuration, Prettier formatting
-- **Commits**: Conventional Commits specification
+- **Python**：遵循PEP 8，使用Black格式化，必须类型提示
+- **TypeScript**：ESLint配置，Prettier格式化
+- **提交**：遵循约定式提交规范
 
 ---
 
-## License
+## 许可证
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## Acknowledgments
-
-- Educational theory based on research by Benjamin Bloom, John Biggs, and others
-- Accreditation framework guidance from ABET and the Washington Accord
-- Open-source community for the excellent tools and libraries
+本项目采用MIT许可证 - 详情请参阅 [LICENSE](LICENSE) 文件。
 
 ---
 
-## Support
+## 致谢
 
-- **Documentation**: [Full Documentation](docs/)
-- **Issues**: [GitHub Issues](https://github.com/your-org/obe-attainment-analysis/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-org/obe-attainment-analysis/discussions)
-- **Email**: support@your-org.edu
+- 教育理论基于Benjamin Bloom、John Biggs等人的研究
+- 认证框架指导来自ABET和华盛顿协议
+- 感谢开源社区提供的优秀工具和库
+
+---
+
+## 支持
+
+- **文档**：[完整文档](docs/)
+- **问题**：[GitHub Issues](https://github.com/your-org/obe-attainment-analysis/issues)
+- **讨论**：[GitHub Discussions](https://github.com/your-org/obe-attainment-analysis/discussions)
+- **邮箱**：support@your-org.edu
 
 ---
 
 <p align="center">
-  <strong>Built with care for Higher Education Excellence</strong>
+  <strong>用心构建，服务高等教育卓越发展</strong>
 </p>
 
 <p align="center">
-  <sub>Copyright 2024 OBE Analysis Team. All rights reserved.</sub>
+  <sub>版权所有 © 2024 OBE分析团队。保留所有权利。</sub>
 </p>
